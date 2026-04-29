@@ -1,0 +1,120 @@
+body {
+    background-color: lightgray;
+}
+
+p {
+    color: darkgreen;
+}
+
+h1 {
+    font-size: 2em;
+}
+
+.content-box {
+    padding: 15px;
+    margin: 15px 0;
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    width: 250px;
+}
+
+table {
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+    min-width: 120px;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+form {
+    margin-top: 10px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"] {
+    padding: 5px;
+    border: 1px solid #ddd;
+}
+
+input[type="submit"] {
+    background-color: green;
+    color: white;
+    padding: 8px;
+    border: none;
+}
+
+input[type="submit"]:hover {
+    background-color: darkgreen;
+}
+
+.transition-button {
+    background-color: lightblue;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.transition-button:hover {
+    background-color: lightcoral;
+}
+
+.animation-box {
+    width: 50px;
+    height: 50px;
+    background-color: lightgreen;
+    position: relative;
+    animation: move 2s infinite alternate;
+}
+
+@keyframes move {
+    from {
+        left: 0;
+    }
+    to {
+        left: 100px;
+    }
+}
+
+.pseudo-list li:nth-child(odd) {
+    background-color: lightpink;
+}
+
+.pseudo-list li:nth-child(even) {
+    background-color: lightblue;
+}
+
+.filter-image {
+    filter: grayscale(100%);
+    transition: filter 0.3s ease;
+}
+
+.filter-image:hover {
+    filter: grayscale(0%);
+}
+
+.quote {
+    position: relative;
+    padding-left: 20px;
+    font-style: italic;
+}
+
+.quote::before {
+    content: "“";
+    font-size: 40px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: lightsalmon;
+}

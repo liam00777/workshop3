@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First HTML Page</title>
+
+    <!-- tää on EXTERNAL CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- tää on INTERNAL CSS -->
+    <style>
+        h2 {
+            color: lightseagreen;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- tää on INLINE CSS -->
+    <h1 style="color: lightcoral;">Welcome to my Page</h1>
+
+    <h2>Liam July</h2>
+    <p>Hello! My name is Liam July. I am a student and I enjoy Thai food.</p>
+
+    <!-- täs on kuva kuva -->
+    <img src="photo.jpg" alt="Photo of Liam" class="filter-image" width="200">
+
+    <!-- täs on div -->
+    <div class="content-box">
+        <h3>About me</h3>
+        <p>I study marketing and I am learning some basics of websites</p>
+    </div>
+
+    <!-- täs on lista -->
+    <h2>My Hobbies</h2>
+    <ul class="pseudo-list">
+        <li>Walking</li>
+        <li>Listening to music</li>
+        <li>Going to the gym</li>
+    </ul>
+
+    <!-- täs on linkki -->
+    <h2>My Favorite Website</h2>
+    <a href="https://www.youtube.com">Visit YouTube</a>
+
+    <!-- täs on taulukko -->
+    <h2>My Courses</h2>
+    <table>
+        <tr>
+            <th>Course</th>
+            <th>Status</th>
+        </tr>
+        <tr>
+            <td>Business Environment</td>
+            <td>Ongoing</td>
+        </tr>
+        <tr>
+            <td>English</td>
+            <td>Ongoing</td>
+        </tr>
+        <tr>
+            <td>Website Development</td>
+            <td>Ongoing</td>
+        </tr>
+    </table>
+
+    <!-- täs on lomake -->
+    <h2>Contact Me</h2>
+    <form>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name"><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email"><br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+
+    <button class="transition-button">Hover me</button>
+
+    <div class="animation-box"></div>
+
+    <blockquote class="quote">
+        This is a sample quote.
+    </blockquote>
+
+</body>
+</html>
